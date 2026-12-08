@@ -5,9 +5,57 @@ title: Thoughts
 
 # Thoughts
 
-Notes on how I think about technical work, systems, and complexity. Not polished essays, just snapshots of understanding at a given time. 
+Notes on how I think about technical work, systems, and complexity. Each one is a snapshot of my thinking at a point in time, not a finished argument. 
 
 More will follow... 
+
+- **On the Accountability Gap in AI Adoption** *(Nov 2026)*
+
+  Discussions about AI replacing human work usually focus on capability: whether it can write code, analyze data, or recommend an engineering decision. But performing a task and taking responsibility for its outcome are different things.
+
+  Knowledge enables a decision. Judgment determines whether it should be made. Accountability establishes who owns its consequences.
+
+  I initially thought the limited adoption of industrial AI was largely a problem of trust in technology. I increasingly think it is also a problem of how organizations distribute accountability.
+
+  Consider an AI solution developed by a data scientist and used by an engineer. The developer is evaluated on model performance and successful deployment. The engineer remains accountable for the operational consequences of using it. From the engineer's perspective, sticking with established methods can be an entirely rational decision: the benefits of adoption are shared, but the consequences of a wrong decision are not.
+
+  Improving model accuracy does not resolve this asymmetry. Those who develop industrial AI should retain meaningful responsibility for how their systems perform after deployment, while operational decision authority stays with those qualified to exercise it.
+
+  **Some AI adoption problems are not technology problems disguised as organizational problems. They are organizational problems disguised as technology problems.**
+
+- **On Domain Expertise During AI Transformation** *(Oct 2026)*
+
+  It is a mistake to view AI transformation primarily through the lens of which existing tasks can be automated.
+
+  In complex industrial systems, experienced engineers possess knowledge that is not explicitly represented in data, documents, or software. They know which measurements are misleading, which operating conditions are unusual, which failure mechanisms are plausible, and when an apparently reasonable result does not make physical sense.
+
+  Much of this knowledge is tacit.
+
+  Domain experts do not need to become AI developers. Their expertise belongs in problem formulation, data labeling, knowledge representation, evaluation, and the design of reliable decision-making systems. These activities are not secondary to AI development. They are part of how industrial intelligence is created.
+
+  **Before thinking about replacing human expertise, we should ask how much of it we have yet to capture.**
+
+- **On Judgment in the AI Era** *(Sep 2026)*
+
+  As AI reduces the cost of acquiring knowledge and executing technical tasks, the relative value of judgment increases.
+
+  The ability to implement a solution is becoming more accessible. The ability to recognize whether a problem is worth solving, whether an approach is fundamentally sound, and whether a result is meaningful is a different capability.
+
+  In research, we sometimes call this scientific taste: the ability to distinguish an interesting problem from a merely difficult one, to recognize a promising direction before the evidence is complete, and to know when further complexity adds little value.
+
+  This is why I do not believe technical depth becomes less important in the AI era. Producing something sophisticated without deep understanding is becoming easier. Evaluating whether it is actually good is not becoming easier at the same rate.
+
+  **When execution becomes abundant, direction becomes increasingly valuable.**
+
+- **On Technical Depth and Cross-Disciplinary Innovation** *(Jul 2026)*
+
+  Some of my most rewarding research experiences have come from transferring methodologies between seemingly unrelated disciplines, from deep learning in aerodynamics to fluorescence imaging in multiphase flow.
+
+  A method that is mature or even routine in one discipline can unlock a previously unresolved problem in another. Recognizing such opportunities requires two things: enough depth to understand the limitations of the existing approach, and enough breadth to recognize what other disciplines can offer.
+
+  Breadth without depth leads to superficial analogies. Depth without breadth makes it hard to see alternatives beyond established methods.
+
+  **Technical depth allows us to understand the boundaries of a problem. Cross-disciplinary understanding allows us to see beyond them.**
 
 - **On "Data Scientist"**  -- In my view, there is no such thing as a data scientist as a separate profession. 
 
@@ -27,6 +75,12 @@ Vibe coding is powerful. But in practice, reliable setup (for me) is simple: *th
   The LLM thinks. The harness does what an OS does: connects the parts, manages state, routes information. Memory management matters more than it appears, for both working context and longer-term state.
 
   The interaction model shifts too. Before, you launched software and operated it. Now you state intent and the system figures out execution. That is not a better interface. It is a different computational model.
+
+  In an industrial context, the harness is more than software orchestration. Domain understanding determines which signals are relevant, which time windows are meaningful, which operating regimes are comparable, which physical constraints must be respected, and what counts as sufficient evidence for a conclusion. It also determines how the agent evaluates its own output, recognizes uncertainty, and escalates decisions when necessary.
+
+  A general-purpose model provides reasoning flexibility, but flexibility alone does not establish reliability. The LLM does not need to be the source of truth. It can act as a reasoning and orchestration layer over trusted data, physical models, computational tools, and engineering knowledge.
+
+  **The harness is where domain knowledge becomes executable.**
 
 - **On Why Generative AI Cannot Be a Scientist (Yet)**
 
