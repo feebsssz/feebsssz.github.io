@@ -1,8 +1,14 @@
 - category: "Data Science & Machine Learning (Complex Systems)"
-  description: Design, fine-tuning, and application of machine learning and deep learning models to solve complex, nonlinear system problems across energy, aerospace, and finance domains. Strong experience with time-series analysis, anomaly detection, forecasting, and interpretable ML (e.g. SHAP). Skilled in constructing domain-informed datasets, feature representations, and evaluation frameworks to support robust modeling under uncertainty. Proficient with PyTorch, TensorFlow, Keras, scikit-learn, and scientific Python ecosystems.
+  description: Design, fine-tuning, and application of machine learning and deep learning models to solve complex, nonlinear system problems across energy, aerospace, and finance domains. Strong experience with time-series analysis, anomaly detection, forecasting, physics-informed machine learning, and interpretable ML (e.g. SHAP). Experienced in foundation model evaluation and adaptation, benchmarking emerging models against domain-specific approaches. Skilled in constructing domain-informed datasets, feature representations, and evaluation frameworks to support robust modeling under uncertainty. Proficient with PyTorch, TensorFlow, Keras, scikit-learn, and scientific Python ecosystems.
 
 - category: "AI Systems & Agentic AI"
   description: Design and implementation of AI systems that integrate machine learning models with agentic workflows and downstream decision-support processes. Experience with prompt design, orchestration patterns, evaluation, and governance of agent-based systems in production contexts. Skilled in building end-to-end ML and AI pipelines, from data modeling and feature engineering to validation, deployment, and long-term operation.
+
+- category: "Cloud & AI Infrastructure"
+  description: Azure (Azure ML, Azure AI Search, Fabric OneLake), enterprise AI infrastructure, CI/CD for ML and agentic systems, data governance and RBAC, SDK and developer-tooling design, model evaluation and Responsible AI standards.
+
+- category: "Technical Leadership & Project Delivery"
+  description: Industrial AI development and adoption, technology benchmarking and evaluation of emerging AI (including foundation models), cross-functional project delivery, and R&D collaboration with international technology and engineering partners (NVIDIA, Cognite, Microsoft, Halliburton). Experienced in technical planning, prioritization, and stakeholder communication, with strong technical writing across peer-reviewed publications, reports, and specifications.
 
 - category: "Software Engineering & Scientific Programming"
   description: Strong background in Python for production systems, data pipelines, and ML workflows. Experience with R, MATLAB, and Fortran for scientific computing and numerical analysis. Proficient with Linux-based development environments, Git, and reproducible research practices. Experienced in high-performance computing, including MPI and parallel execution.
@@ -14,10 +20,7 @@
   description: Advanced experience with computational fluid dynamics for multiphysics simulation and model validation. Proficient in OpenFOAM and Ansys Fluent for numerical simulation of complex flow systems. Experienced in post-processing and visualization.
 
 - category: "Experimental Systems & Measurement"
-  description: Specialized in experimental fluid mechanics and multiphase flow diagnostics. Experience with advanced measurement techniques including PIV, SMPS, UV spectroscopy, thermographic sampling, and thin-film metrology. Skilled in experimental design, data acquisition systems, calibration, and LabVIEW-based instrumentation.
-
-- category: "Technical Leadership & Project Delivery"
-  description: Experience leading and coordinating technical projects across interdisciplinary teams. Skilled in project planning, risk assessment, stakeholder communication, and delivery of technical milestones. Strong technical writing skills, including peer-reviewed publications, technical reports, and specifications.
+  description: Specialized in experimental fluid mechanics and multiphase flow diagnostics. Experience with advanced measurement techniques including PIV, SMPS, UV spectroscopy, thermographic sampling, fluorescence imaging, and thin-film metrology. Skilled in experimental design, data acquisition systems, calibration, and LabVIEW-based instrumentation.
 
 - category: "Languages"
   description: "English (fluent), Chinese (native), French (basic), Norwegian (basic)"

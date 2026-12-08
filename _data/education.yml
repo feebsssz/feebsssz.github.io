@@ -1,9 +1,10 @@
 - degree: Ph.D., Energy and Petroleum Engineering
   institution: "[University of Stavanger](https://www.uis.no/en), Norway"
   start: 2021
-  end: 2024
+  end: 2025
   details:
     - Research focused on computational and experimental fluid dynamics, multiphase flow, instability analysis, and modeling of complex multiphase systems under uncertainty.
+    - Developed and validated computational and experimental methodologies, including the adaptation of fluorescence imaging techniques from biomedical research to quantify microscale liquid films and investigate interfacial flow physics. Results published in *Scientific Reports* ([link](https://doi.org/10.1038/s41598-023-31732-9)).
     - "Thesis: *Fluid Displacement in Confined Geometries: Experimental and Computational Studies of Interfacial Dynamics, Flow Characteristics, and Wall Film Removal* ([link](https://hdl.handle.net/11250/3205019))"
 
 - degree: Master of Liberal Arts, Data Science
@@ -11,6 +12,7 @@
   start: 2022
   end: 2024
   details:
+    - Graduate studies in machine learning, statistical modeling, data engineering, and applied data science.
     - "Thesis: *Extreme weather mortgage risk analysis: a deep learning approach to forecasting loan default and performance under macroeconomic and climate uncertainty.* (Sponsored by PNC Bank)"
 
 - degree: Master of Science, Aerospace Engineering
@@ -20,13 +22,13 @@
   details:
     - "Thesis: Numerical modeling of non-equilibrium plasma-assisted combustion using CFD and multi-physics simulation."
     - "Highly cited work: Application of Convolutional Neural Network (CNN) to predict airfoil lift coefficient."
-    - Successfully passed comprehensive examination and attained doctoral candidacy in Combustion & Propulsion and Fluid Mechanics Turbulence Flow.
+    - Passed the doctoral comprehensive examination and attained doctoral candidacy in Combustion & Propulsion and Fluid Mechanics/Turbulence.
 
 - degree: Bachelor of Science, Aerospace Engineering
   institution: "[Georgia Institute of Technology](https://ae.gatech.edu/), GA, USA"
   start: 2012
   end: 2015
   details:
-    - "Completed two minors: Energy Systems; Eastern Asian Studies."
+    - "Completed two minors: Energy Systems; East Asian Studies."
     - Graduated with Honors.
     - "Study Abroad: [University of Oxford](https://www.worc.ox.ac.uk/), Worcester College, UK (2012); [University of Limerick](https://www.ul.ie/), Ireland (2013)."

@@ -18,7 +18,7 @@ title: Research Awards
 - **German Academic Exchange Service (DAAD) Fellowship in Science and Engineering** (May–Aug 2014)
   DAAD & TU Berlin, Germany
 
-- **Faculty Materials Supplied and Travel Grants** (May–Aug 2014)
+- **Faculty Research Materials and Travel Grant** (May–Aug 2014)
   *Project: Thermodynamics evolution of pulse detonation combustion for gas turbine power cycles*
   Georgia Institute of Technology
 

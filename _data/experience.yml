@@ -5,18 +5,21 @@
   projects:
     - name: "AI@Core / AI Pod – Production Anomaly Detection for Well & Equipment Monitoring"
       items:
-        - Core data scientist responsible for designing, implementing, and validating an end-to-end time-series anomaly detection framework across well production and equipment monitoring, an executive-sponsored AI@Core pilot project evaluating AI capability for real production use cases, with successful pilots progressing to production deployment.
+        - One of the first data scientists to join the executive-sponsored AI@Core initiative, designing, implementing, and validating an end-to-end time-series anomaly detection framework for well production and equipment monitoring, with successful pilots progressing to production deployment.
         - Project selected to scale further under the AI Pod campaign targeting large-scale rollout at production maturity, with use cases mapped to key [Yggdrasil](https://akerbp.com/en/project/noaka-2/) monitoring anomalies including scale build-up, pressure deviations, productivity tracking, and valve health.
         - Developed physics-informed learned representations encoding thermodynamic, multiphase flow, and hydraulic domain knowledge into interpretable feature spaces from multivariate sensor data, enabling robust detection of fouling, scaling, and equipment degradation across diverse operating conditions.
         - Built and benchmarked anomaly detection approaches including deep learning classifiers, attention-based architectures, and zero-shot foundation models, validated on both public industry benchmarks and real operational data.
         - Designed evaluation frameworks incorporating trend-aware detection scoring and failure-mode analysis, validated against confirmed maintenance events.
     - name: "Evaluation of NVIDIA [NV-Tesseract-AD](https://developer.nvidia.com/blog/advancing-anomaly-detection-for-industry-applications-with-nvidia-nv-tesseract-ad/) Foundation Model"
       items:
-        - Led hands-on technical evaluation of NVIDIA's time-series foundation models for anomaly detection across four model iterations (transformer-based classifier, diffusion-based, zero-shot forecasting, DARR mode), serving as primary technical point of contact in direct collaboration with NVIDIA's model engineers, facilitated through Cognite. Use case results adopted by Cognite's Dune team for their application demo at NVIDIA GTC 2025.
+        - Led hands-on technical evaluation of NVIDIA's time-series foundation models for anomaly detection across four model iterations (transformer-based classifier, diffusion-based, zero-shot forecasting, DARR mode), serving as primary technical point of contact in direct collaboration with NVIDIA's model engineers, facilitated through Cognite. Use case results adopted by Cognite's Dune team for their application demo at NVIDIA GTC 2026.
         - Systematically benchmarked NVIDIA models across diverse industrial data types (physics-engineered features, raw noisy sensor signals, sparse data, and multivariate well data), demonstrating how physics-informed domain knowledge improves model robustness and reduces configuration sensitivity.
         - Developed novel evaluation methodology including error derivative analysis to handle multiple anomaly dynamics, demonstrating that understanding evaluation metrics is critical for deploying zero-shot models on noisy industrial production signals.
         - Re-implemented NVIDIA's transformer architecture as a custom multivariate version trained on domain data, achieving comparable performance to their pre-trained model, proving feasibility of in-house alternatives when vendor models don't cover operational needs.
         - Provided direct technical feedback to NVIDIA on performance findings, identified limitations, and reported bugs, informing anomaly detection scoping for the Yggdrasil production monitoring platform.
+    - name: "Drilling Micro-Tortuosity PoC"
+      items:
+        - Initiated a drilling micro-tortuosity proof of concept in collaboration with Halliburton, InformatiQ, and internal drilling stakeholders, establishing a foundation for further technological and business development.
     - name: "AI Foundation Platform Development (Software, Infrastructure, Agents)"
       items:
         - Core member of the AI Execution & Data Science Team building Aker BP's enterprise AI foundation for development, deployment, and lifecycle management of AI agents and copilots.
@@ -28,11 +31,11 @@
       items:
         - Contributed to defining and shaping best practices for incorporating agentic AI and LLM-based tooling into daily workflows, with a focus on correctness, maintainability, and production suitability.
         - Advised teams on when and how AI-assisted coding can be effectively applied, and where traditional engineering approaches are required, ensuring AI tools are used as accelerators rather than decision-makers.
-        - Participated in spec-driven coding initiatives, contributing hands-on evaluations and technical feedback on the practical adoption of AI-assisted development workflows.
+        - Contributed to technical collaboration with Microsoft on AI-assisted and agentic software-development workflows, providing hands-on evaluation and guidance on practical adoption.
         - Evaluated AI-generated code paths, workflows, and design patterns against engineering standards, reliability requirements, and system-level constraints.
-        - Applied disciplined judgment in selecting and combining physics-based models, statistical methods, machine learning, and AI tools based on problem structure, risk profile, and production constraints.
+        - Contribute to technical planning, prioritization, and interdisciplinary project delivery, advising on the appropriate application of physics-based models, machine learning, and emerging AI technologies based on operational requirements and business needs.
 
-- role: Lead R&D Engineer
+- role: R&D Engineer
   organization: Marwell Tech AS
   start: 03/2025
   end: 06/2025
@@ -68,6 +71,9 @@
         - Designed experimental methodologies to validate numerical models and assess model fidelity against controlled observations.
         - Analyzed high-variance experimental datasets to extract robust signals, quantify uncertainty, and evaluate model assumptions.
         - Built structured datasets combining experimental and simulated data to support systematic comparison and interpretation.
+    - name: "Cross-Disciplinary Experimental Methods"
+      items:
+        - Adapted fluorescence imaging techniques from biomedical research to quantify micrometer-scale liquid films, enabling new insights into interfacial flow phenomena that had previously been difficult to observe and quantify. Results published in *Scientific Reports* ([link](https://doi.org/10.1038/s41598-023-31732-9)).
     - name: "Research Delivery"
       items:
         - Integrated experimental findings and numerical modeling to reason about complex system behavior under incomplete and imperfect information.
